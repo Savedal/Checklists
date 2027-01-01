@@ -6,7 +6,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Savedal/Checklists.git
-    commit_sha: 0000000000000000000000000000000000000000
+    commit_sha: 972e27893280c61cc0d11accf90e9ab2152aafea
 short_description: Reusable tickable checklists from a file on the SD card
 description: "@README.md"
 changelog: "@CHANGELOG.md"
