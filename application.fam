@@ -1,0 +1,13 @@
+App(
+    appid="checklists",
+    name="Checklists",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="checklists_app",
+    requires=["gui", "storage"],
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_icon="icon.png",
+    fap_author="Savedal",
+    fap_version="1.0",
+    fap_description="Reusable tickable checklists (suitcase, work bag, tasks) from an editable file on the SD card.",
+)
